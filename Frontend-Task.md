@@ -31,5 +31,6 @@ Sample output3:
 "9:30 AM to 1:30 PM, 5:00 PM to 9:00 PM except Sunday"
 ```
 
- 1. Use AngularJs
- 2. Create a git repository and after completion share with us.
+1. Use AngularJs
+2. Create a git repository and after completion share with us
+3. Take assumptions if needed 
