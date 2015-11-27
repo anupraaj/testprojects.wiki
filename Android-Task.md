@@ -1,6 +1,6 @@
 App having 1 Activity
 
-Data => Fetch list of counties from: http://staging.pstakecare.com/mock/countries.json
+Data => Fetch list of countries from: http://staging.pstakecare.com/mock/countries.json
 
 Display them in a list. With headers "name" and  "area". Sort by area.
 Store/Cache the list to make it available without internet
