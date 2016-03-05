@@ -5,7 +5,7 @@ Manual Testing : https://pstakecare.com/
 Automation:
 
 1. Create a repository on git. 
-2. Using a suitable language of your choice(Java, Ruby, Python), design a framework on selenium.
+2. Using a suitable language of your choice(Java, Ruby, Python) design automation suite using selenium.
 3. Design and run at least 3 test cases of your choice. Decide your test cases , test steps and automate it.
 4. Push the code with proper commit messages
 5. Document everything on how to run it on Read me file on git.
