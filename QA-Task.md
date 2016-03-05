@@ -1,0 +1,11 @@
+Manual Testing : https://pstakecare.com/
+
+1. Given is the site, for which you need to test and find as many bugs as you can from your basic understanding of how will User perceive the app. Suggestions are welcome too
+
+Automation:
+
+1. Create a repository on git. 
+2. Using a suitable language of your choice(Java, Ruby, Python), design a framework on selenium.
+3. Design and run at least 3 test cases of your choice. Decide your test cases , test steps and automate it.
+4. Push the code with proper commit messages
+5. Document everything on how to run it on Read me file on git.
