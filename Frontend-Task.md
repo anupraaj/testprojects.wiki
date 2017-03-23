@@ -34,4 +34,4 @@ Sample output3:
 1. Use AngularJs
 2. Create a git repository and after completion share with us
 3. Take assumptions if needed 
-4. Fetch data from here to test http://staging.pstakecare.com/mock/hospitaldetail.json
+4. Fetch data from here to test https://staging.pstakecare.com/api/v1/details?hos=215
